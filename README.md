@@ -3,6 +3,11 @@
 A Magic 8 Ball for the Shanling Q2 running [Q2 Pod](https://github.com/DiamondBond/q2-pod).
 It shows up in **Library → Games**.
 
+<p align="center">
+  <img src="docs/screenshot.png" alt="The start screen: the Magic 8 Ball title over a rainbow sunburst, and the ball's blue pyramid saying Press centre button to shake" width="375">
+  <img src="docs/answer.png" alt="After 20 shakes: the pyramid says Without a doubt, with ribbons of colour and twinkles in the liquid" width="375">
+</p>
+
 | To | Do this |
 | --- | --- |
 | Ask it something | Think of a question, then press **Centre** |
