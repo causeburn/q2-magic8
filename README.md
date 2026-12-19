@@ -15,6 +15,9 @@ from 20 there are lots. No sound. Left untouched for 5 minutes it closes by itse
 
 ## Installing
 
+[Download `magic8.zip`](https://github.com/causeburn/q2-magic8/releases/latest/download/magic8.zip) from the
+[latest release](https://github.com/causeburn/q2-magic8/releases/latest).
+
 1. Unzip `magic8.zip`. It holds one folder, `.magic8` (hidden on a Mac: Cmd+Shift+. in Finder shows it).
 2. Plug the Q2 into your computer and copy `.magic8` to the root of the microSD card.
 3. Eject, unplug, and open **Library → Games → Magic 8 Ball**.
